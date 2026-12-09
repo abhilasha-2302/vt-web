@@ -30,7 +30,8 @@ import {
   PlayCircle,
   ChevronDown,
   Globe,
-  FileText
+  FileText,
+  Download
 } from "lucide-react";
 import { useState, useEffect } from "react";
 
@@ -269,8 +270,10 @@ export default function SDCVPXPage() {
       highlight: true
     }
   ];
-  // const sdcvpXDownloadUrl =
-  //   "https://github.com/abhilasha-2302/vt-web/releases/download/v1.0/SdCvP-X.zip";
+  const sdcvpXDownloadUrl =
+    "https://github.com/abhilasha-2302/vt-web/raw/refs/heads/main/SdCvP-X.zip";
+  const aspenPerfTestPlanDownloadUrl =
+    "https://github.com/abhilasha-2302/vt-web/raw/refs/heads/main/ASPEN_P_NIC_Perf_Test_Plan.xlsx";
   return (
     <Layout>
       <Head>
@@ -322,13 +325,20 @@ export default function SDCVPXPage() {
                       <PlayCircle className="h-5 w-5 mr-3" />
                       Request Demo
                     </a>
-                    {/* <a
+                    <a
                       href={sdcvpXDownloadUrl}
                       className="bg-white text-green-700 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center shadow-lg"
                     >
                       <Download className="h-5 w-5 mr-3" />
                       Download SdCvP-X
-                    </a> */}
+                    </a>
+                    <a
+                      href={aspenPerfTestPlanDownloadUrl}
+                      className="bg-white text-green-700 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center shadow-lg"
+                    >
+                      <Download className="h-5 w-5 mr-3" />
+                      Download Performance Test Plan
+                    </a>
                   </div>
                 </div>
               </div>
@@ -678,13 +688,20 @@ export default function SDCVPXPage() {
               <PlayCircle className="h-5 w-5 mr-3" />
               Request Demo
             </a>
-            {/* <a
+            <a
               href={sdcvpXDownloadUrl}
               className="bg-green-700 text-white px-12 py-4 rounded-lg font-semibold hover:bg-green-800 transition-colors flex items-center justify-center"
             >
               <Download className="h-5 w-5 mr-3" />
               Download SdCvP-X
-            </a> */}
+            </a>
+            <a
+              href={aspenPerfTestPlanDownloadUrl}
+              className="bg-green-700 text-white px-12 py-4 rounded-lg font-semibold hover:bg-green-800 transition-colors flex items-center justify-center"
+            >
+              <Download className="h-5 w-5 mr-3" />
+              Download Performance Test Plan
+            </a>
           </div>
         </div>
       </section>
