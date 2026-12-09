@@ -270,8 +270,8 @@ export default function SDCVPXPage() {
       highlight: true
     }
   ];
-  const sdcvpXPackageDownloadUrl =
-    "https://github.com/abhilasha-2302/vt-web/releases/download/v1.0/SdCvP-X_Package.7z";
+  const sdcvpXDownloadUrl =
+    "https://github.com/abhilasha-2302/vt-web/releases/download/v1.0/SdCvP-X.zip";
   return (
     <Layout>
       <Head>
@@ -324,11 +324,11 @@ export default function SDCVPXPage() {
                       Request Demo
                     </a>
                     <a
-                      href={sdcvpXPackageDownloadUrl}
+                      href={sdcvpXDownloadUrl}
                       className="bg-white text-green-700 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center shadow-lg"
                     >
                       <Download className="h-5 w-5 mr-3" />
-                      Download SdCvP-X Package
+                      Download SdCvP-X
                     </a>
                   </div>
                 </div>
@@ -680,11 +680,11 @@ export default function SDCVPXPage() {
               Request Demo
             </a>
             <a
-              href={sdcvpXPackageDownloadUrl}
+              href={sdcvpXDownloadUrl}
               className="bg-green-700 text-white px-12 py-4 rounded-lg font-semibold hover:bg-green-800 transition-colors flex items-center justify-center"
             >
               <Download className="h-5 w-5 mr-3" />
-              Download SdCvP-X Package
+              Download SdCvP-X
             </a>
           </div>
         </div>
